@@ -30,6 +30,26 @@ Built with (but not limited to) :
    - (optional) `python3 -m venv venv`
 4. `python3 server.py`
 
+## Optional Delay
+
+This project provides `start_server.sh` and `start_server.fish` to help set the python virtual environment and start the API server.
+
+Optionally the scripts can mimic network latency. Using `--max-delay` parameter will introduce a random delay in the API responses. Provide the number of milliseconds, and the server will be started with randomized delay of the upper limit provided.
+
+**Bash example:**
+```bash
+# when using bash shell
+# order-pizza-api server will randomly delay up to 5 seconds per request
+./start_server.sh --max-delay 5000
+```
+
+**Fish example:**
+```fish
+# when using fish shell
+# order-pizza-api server will randomly delay up to 5 seconds per request
+./start_server.fish --max-delay 5000
+```
+
 ## Usage
 
 **Example Response**
