@@ -11,7 +11,7 @@ set -l i 1
 set -l args_count (count $argv)
 while test $i -le $args_count
     set -l arg $argv[$i]
-    if test "$arg" = "--add-delay"
+    if test "$arg" = "--max-delay"
         set -l next_idx (math $i + 1)
         set MAX_RANDOM_DELAY $argv[$next_idx]
     end
